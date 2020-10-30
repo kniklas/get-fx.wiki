@@ -1,10 +1,15 @@
 # GetFX TO DO
 
+## Phase 1
 - [ ] `print(GetFX('USD'))` will nicely print the result - override `__str__()` method in GetFX base class
 - [ ] split to target classes/packages
 - [ ] document methods, classes, packages
 - [ ] apply github CI
 - [ ] merge to master
 
-# Later
+## Phase 2
+- [ ] import FX-es from page (directly, or from directory?) to SQL lite DB
 - [ ] store FX-es in SQL lite DB and write tests for that
+
+## Phase 3
+- [ ] write another module that analyses historic FX rates to get optimal investment (buying) strategy. It will use FX-es stored in GetFX database, eventually will fetch new ones (?)
