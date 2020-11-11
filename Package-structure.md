@@ -1,13 +1,16 @@
 
 ```
 GetFX/
- |--- getfx.py
- |--- GetFXNBP/
+|--- GetFX/ (generic documentation)
+        |--- __init__.py
+        |--- getfx.py
+        |--- getfx_test.py
+|--- GetFXNBP/ (specific implementation)
 	|--- __init__.py
- 	|--- getfxnbp.py
- 	|--- getfxnbp_test.py
- |--- getfx_cmd.py
- |--- README.md
+	|--- getfxnbp.py
+	|--- getfxnbp_test.py
+|--- getfx_cmd.py (specific command line implementation)
+|--- README.md
 ```
 
 References:
