@@ -3,9 +3,8 @@
 ## Phase 1
 - [x] `print(GetFX('USD'))` will nicely print the result - override `__str__()` method in GetFX base class
 - [x] try to apply different monkey patching: [see pytest docs ](https://docs.pytest.org/en/stable/monkeypatch.html#monkeypatching-returned-objects-building-mock-classes) and apply yield teardown method - **not done**: check in book to order if/how to apply monkey patching in fixtures that return value using `yield` statement
-- [ ] consider if pytest.params could be used
-- [ ] split to target classes/packages
-- [ ] document methods, classes, packages
+- [x] consider if pytest.params could be used (**not done**)
+- [ ] split to target classes/packages & document methods, classes, packages
 - [ ] apply github CI
 - [ ] merge to master
 
