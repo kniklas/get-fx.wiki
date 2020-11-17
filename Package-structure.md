@@ -8,8 +8,8 @@ GetFX/
 |--- GetFXNBP/ (specific implementation)
 	|--- __init__.py
 	|--- getfxnbp.py
-        |--- getfxnbp_cmd.py (specific command line implementation)
 	|--- getfxnbp_test.py
+|--- getfxnbp_cmd.py (specific command line implementation)
 |--- README.md
 ```
 
