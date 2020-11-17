@@ -5,13 +5,13 @@
 - [x] try to apply different monkey patching: [see pytest docs ](https://docs.pytest.org/en/stable/monkeypatch.html#monkeypatching-returned-objects-building-mock-classes) and apply yield teardown method - **not done**: check in book to order if/how to apply monkey patching in fixtures that return value using `yield` statement
 - [x] consider if pytest.params could be used (**not done**)
 - [x] split to target classes/packages 
-- [ ] document methods, classes, packages
 - [ ] consider to write test for base class:
   - GetFX object created
   - constructor attributes are present 
   - _delete() method is present (iscallable)
   - _get_request() and _store_response() are raising NotImplementedError
   - __str__() returns a string (without checking specifics)
+- [ ] document methods, classes, packages
 - [ ] apply github CI
 - [ ] merge to master
 
