@@ -11,6 +11,7 @@
   - _delete() method is present (iscallable)
   - _get_request() and _store_response() are raising NotImplementedError
   - __str__() returns a string (without checking specifics)
+- [ ] consider moving parser to separate class (?) and write unit tests for it (with mocked NBP connection)
 - [ ] document methods, classes, packages
 - [ ] apply github CI
 - [ ] merge to master
