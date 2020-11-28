@@ -12,12 +12,15 @@
   - _get_request() and _store_response() are raising NotImplementedError
   - __str__() returns a string (without checking specifics)
 - [x] consider moving parser to separate class (?) and write unit tests for it (with mocked NBP connection)
-- [ ] consider how really packages and modules should be created. Do we need 3 packages? How they should be created?
-- [ ] document methods, classes, packages
+- [x] consider how really packages and modules should be created. Do we need 3 packages? How they should be created?
+- [ ] document methods, classes, packages; publish documentation
 - [ ] apply github CI
 - [ ] merge to master
+- [ ] consider creation of pypi package
 
 ## Phase 2
+- [ ] consider creation of homebrew package
+- [ ] consider creation of apt package
 - [ ] import FX-es from page (directly, or from directory?) to SQL lite DB
 - [ ] store FX-es in SQL lite DB and write tests for that
 
