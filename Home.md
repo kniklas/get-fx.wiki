@@ -16,10 +16,10 @@
 - [ ] document methods, classes, packages; publish documentation; RST; sphinx; readthedocs
   - https://www.python.org/dev/peps/pep-0257/
   - https://www.python.org/dev/peps/pep-0008/#documentation-strings
+- [ ] alternatively consider creation of pypi package
 - [ ] before packaging consider make install to copy package to /usr/local/share and link to /usr/local/bin; however this installation requires virtual environment with dependent packages! So not sure if it makes sense, or maybe better create pip package first?
 - [ ] apply github CI
 - [ ] merge to master
-- [ ] consider creation of pypi package
 
 ## Phase 2
 - [ ] consider creation of homebrew package
