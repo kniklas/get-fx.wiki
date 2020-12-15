@@ -13,12 +13,14 @@
   - __str__() returns a string (without checking specifics)
 - [x] consider moving parser to separate class (?) and write unit tests for it (with mocked NBP connection)
 - [x] consider how really packages and modules should be created. Do we need 3 packages? How they should be created?
-- [ ] document methods, classes, packages; publish documentation; RST; sphinx; readthedocs
+- [x] document methods, classes, packages; publish documentation; 
   - https://www.python.org/dev/peps/pep-0257/
   - https://www.python.org/dev/peps/pep-0008/#documentation-strings
-- [ ] alternatively consider creation of pypi package
-- [ ] before packaging consider make install to copy package to /usr/local/share and link to /usr/local/bin; however this installation requires virtual environment with dependent packages! So not sure if it makes sense, or maybe better create pip package first?
 - [ ] apply github CI
+- [ ] before packaging consider make install to copy package to /usr/local/share and link to /usr/local/bin; however this installation requires virtual environment with dependent packages! So not sure if it makes sense, or maybe better create pip package first?
+- [ ] documentation RST; sphinx; readthedocs
+- [ ] alternatively consider creation of pypi package
+- [ ] consider keeping dusting in separate branch
 - [ ] merge to master
 
 ## Phase 2
