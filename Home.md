@@ -16,7 +16,9 @@
 - [x] document methods, classes, packages; publish documentation; 
   - https://www.python.org/dev/peps/pep-0257/
   - https://www.python.org/dev/peps/pep-0008/#documentation-strings
-- [ ] apply github CI
+- [x] apply github CI
+- [ ] [coverage.py](https://coverage.readthedocs.io/en/coverage-5.2.1/source.html) use `omit` to ignore tests folder. Then check results on [coveralls](https://coveralls.io/github/kniklas/get-fx)
+- [ ] [coveralls](https://github.com/marketplace/actions/coveralls-python) try to keep only one job if possible (?) or we have to use two? 
 - [ ] before packaging consider make install to copy package to /usr/local/share and link to /usr/local/bin; however this installation requires virtual environment with dependent packages! So not sure if it makes sense, or maybe better create pip package first?
 - [ ] documentation RST; sphinx; readthedocs
 - [ ] alternatively consider creation of pypi package
