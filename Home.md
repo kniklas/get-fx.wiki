@@ -25,6 +25,9 @@
 - [ ] documentation RST ; 
   - sphinx; 
   - where to host? (readthedocs or github specific)
+- [ ] determine License and update Readme
+- [ ] experiment with pull requests and safeguards (linting, testing)
+  - create CONTRIBUTE.md or DEVELOP.md
 - [ ] consider keeping docstring version of code in separate branch (branched from master)
 - [ ] push all to master + make public
 
