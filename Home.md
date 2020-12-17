@@ -19,11 +19,14 @@
 - [x] apply github CI
 - [ ] [coverage.py](https://coverage.readthedocs.io/en/coverage-5.2.1/source.html) use `omit` to ignore tests folder. Then check results on [coveralls](https://coveralls.io/github/kniklas/get-fx)
 - [ ] [coveralls](https://github.com/marketplace/actions/coveralls-python) try to keep only one job if possible (?) or we have to use two? 
-- [ ] before packaging consider make install to copy package to /usr/local/share and link to /usr/local/bin; however this installation requires virtual environment with dependent packages! So not sure if it makes sense, or maybe better create pip package first?
-- [ ] documentation RST; sphinx; readthedocs
-- [ ] alternatively consider creation of pypi package
-- [ ] consider keeping dusting in separate branch
-- [ ] merge to master
+- [ ] package 
+  - before packaging consider make install to copy package to /usr/local/share and link to /usr/local/bin; however this installation requires virtual environment with dependent packages! So not sure if it makes sense, or maybe better create pip package first?
+  - set-up version
+- [ ] documentation RST ; 
+  - sphinx; 
+  - where to host? (readthedocs or github specific)
+- [ ] consider keeping docstring version of code in separate branch (branched from master)
+- [ ] push all to master + make public
 
 ## Phase 2
 - [ ] consider creation of homebrew package
