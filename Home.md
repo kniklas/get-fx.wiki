@@ -21,7 +21,8 @@
 - [ ] [coveralls](https://github.com/marketplace/actions/coveralls-python) try to keep only one job if possible (?) or we have to use two? 
 - [ ] package 
   - before packaging consider make install to copy package to /usr/local/share and link to /usr/local/bin; however this installation requires virtual environment with dependent packages! So not sure if it makes sense, or maybe better create pip package first?
-  - set-up version
+  - set-up versions correctly accordingly to [PEP-440](https://www.python.org/dev/peps/pep-0440/)
+  - consider if/how to publish package on github repo page
 - [ ] documentation RST ; 
   - sphinx; 
   - where to host? ([readthedocs](https://readthedocs.org/) or [github pages](https://pages.github.com/))
