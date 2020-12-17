@@ -24,7 +24,7 @@
   - set-up version
 - [ ] documentation RST ; 
   - sphinx; 
-  - where to host? (readthedocs or github specific)
+  - where to host? ([readthedocs](https://readthedocs.org/) or [github pages](https://pages.github.com/))
 - [ ] determine License and update Readme
 - [ ] experiment with pull requests and safeguards (linting, testing)
   - create CONTRIBUTE.md or DEVELOP.md
