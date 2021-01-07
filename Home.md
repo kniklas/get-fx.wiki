@@ -20,19 +20,21 @@
 - [x] [coverage.py](https://coverage.readthedocs.io/en/coverage-5.2.1/source.html) 
   - use `omit` to ignore tests folder. Then check results on [coveralls](https://coveralls.io/github/kniklas/get-fx)
   - or add new test for __main__() when is invoked from command line
-- [ ] [coveralls](https://github.com/marketplace/actions/coveralls-python) try to keep only one job if possible (?) or we have to use two? 
 - [x] rebase / squash master and other branches
 - [ ] package 
-  - before packaging consider make install to copy package to /usr/local/share and link to /usr/local/bin; however this installation requires virtual environment with dependent packages! So not sure if it makes sense, or maybe better create pip package first?
-  - set-up versions correctly accordingly to [PEP-440](https://www.python.org/dev/peps/pep-0440/)
-  - consider if/how to publish package on github repo page
+  - familiarize with these links: [tutorial](https://packaging.python.org/tutorials/packaging-projects/), [Packaging and distributing](https://packaging.python.org/guides/distributing-packages-using-setuptools/), [Setup tools doc](https://setuptools.readthedocs.io/en/latest/setuptools.html), [sample project](https://github.com/pypa/sampleproject)
+  - [ ] determine License and update Readme
+  - [ ] set-up versions correctly accordingly to [PEP-440](https://www.python.org/dev/peps/pep-0440/)
+  - [ ] create CONTRIBUTE.md or DEVELOP.md
+  - [ ] consider if/how to publish package on github repo page
+  - [ ] consider what / if development tools could be installed with the package
+  - [ ] *optional* consider make install to copy package to /usr/local/share and link to /usr/local/bin; however this installation requires virtual environment with dependent packages! So not sure if it makes sense, or maybe better create pip package first?
 - [ ] documentation RST ; 
   - sphinx; 
   - where to host? ([readthedocs](https://readthedocs.org/) or [github pages](https://pages.github.com/))
-- [ ] determine License and update Readme
 - [ ] experiment with pull requests and safeguards (linting, testing)
-  - create CONTRIBUTE.md or DEVELOP.md
 - [ ] consider keeping docstring version of code in separate branch (branched from master)
+- [ ] [coveralls](https://github.com/marketplace/actions/coveralls-python) try to keep only one job if possible (?) or we have to use two? 
 - [ ] push all to master + make public
 
 ## Phase 2
