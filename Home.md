@@ -23,6 +23,7 @@
 - [x] rebase / squash master and other branches
 - [ ] package 
   - familiarize with these links: [tutorial](https://packaging.python.org/tutorials/packaging-projects/), [Packaging and distributing](https://packaging.python.org/guides/distributing-packages-using-setuptools/), [Setup tools doc](https://setuptools.readthedocs.io/en/latest/setuptools.html), [sample project](https://github.com/pypa/sampleproject)
+  - [ ] verify if `setup.cfg` is required for [coverage.py](https://coverage.readthedocs.io/en/coverage-5.2.1/source.html) or maybe `setup.py` is enough
   - [ ] determine License and update Readme
   - [ ] set-up versions correctly accordingly to [PEP-440](https://www.python.org/dev/peps/pep-0440/)
   - [ ] create CONTRIBUTE.md or DEVELOP.md
