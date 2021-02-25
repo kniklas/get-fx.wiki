@@ -27,13 +27,13 @@
   - [ ] check badger from [here](https://pypi.org/project/nameless/) and [requires.io](https://requires.io/github/ionelmc/cookiecutter-pylibrary/requirements/?branch=master)
   - [ ] verify if `setup.cfg` is required for [coverage.py](https://coverage.readthedocs.io/en/coverage-5.2.1/source.html) or maybe `setup.py` is enough - [check this](https://github.com/marketplace/actions/coveralls-python)
   - [ ] add to development hints about using tax and tox-pyenv: https://pypi.org/project/tox-pyenv/
-  - [ ] determine License and update Readme
+  - [x] determine License and update Readme
   - [x] set-up versions correctly accordingly to [PEP-440](https://www.python.org/dev/peps/pep-0440/)
-  - [ ] create CONTRIBUTE.md or DEVELOP.md
-  - [ ] consider if/how to publish package on github repo page
+  - [x] create CONTRIBUTE.md or DEVELOP.md
+  - [x] consider if/how to publish package on github repo page
   - [x] consider what / if development tools could be installed with the package
   - [x] *optional* consider make install to copy package to /usr/local/share and link to /usr/local/bin; however this installation requires virtual environment with dependent packages! So not sure if it makes sense, or maybe better create pip package first?
-- [ ] documentation RST ; 
+- [x] documentation RST ; 
   - sphinx; 
   - where to host? ([readthedocs](https://readthedocs.org/) or [github pages](https://pages.github.com/))
 - [ ] experiment with pull requests and safeguards (linting, testing)
