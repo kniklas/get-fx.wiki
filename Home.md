@@ -57,6 +57,8 @@ To do:
 	- dev
 	- master
 
+- <FEAT> revise structure of GitHub Actions into jobs / steps, etc.
+
 ## Phase 2
 - [ ] consider creation of homebrew package
 - [ ] consider creation of apt package
