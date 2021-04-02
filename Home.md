@@ -36,10 +36,26 @@
 - [x] documentation RST ; 
   - sphinx; 
   - where to host? ([readthedocs](https://readthedocs.org/) or [github pages](https://pages.github.com/))
-- [ ] experiment with pull requests and safeguards (linting, testing)
-- [ ] consider keeping docstring version of code in separate branch (branched from master)
-- [ ] [coveralls](https://github.com/marketplace/actions/coveralls-python) try to keep only one job if possible (?) or we have to use two? 
+- [x] experiment with pull requests and safeguards (linting, testing)
+- [-] consider keeping docstring version of code in separate branch (branched from master)
+- [x] [coveralls](https://github.com/marketplace/actions/coveralls-python) try to keep only one job if possible (?) or we have to use two? 
 - [ ] push all to master + make public
+
+To do:
+- add in readme information where changes are published:
+	- documentation: staging and prod
+	- package
+<MERGE to DEV>
+
+- remove old folder (getfx-staging) on : https://github.com/kniklas/pages-staging
+
+- <FEAT> parametrise publish depending on target branch:
+	- dev & PR
+	- master & PR
+
+- <FEAT> parametrise package publish depending on target branch:
+	- dev
+	- master
 
 ## Phase 2
 - [ ] consider creation of homebrew package
